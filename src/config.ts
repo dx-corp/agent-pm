@@ -14,7 +14,7 @@ export interface Config {
 
 const PROVIDERS: Provider[] = ["openai", "anthropic", "google"];
 
-const DEFAULT_MODEL: Record<Provider, string> = {
+export const DEFAULT_MODEL: Record<Provider, string> = {
 	openai: "gpt-4o-mini",
 	anthropic: "claude-sonnet-4-6",
 	google: "gemini-2.5-flash",
