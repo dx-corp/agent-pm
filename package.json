@@ -15,7 +15,7 @@
 	},
 	"dependencies": {
 		"@earendil-works/pi-agent-core": "1.4.0",
-		"@earendil-works/pi-ai": "1.4.0",
+		"@earendil-works/pi-ai": "1.7.0",
 		"@slack/bolt": "5.1.0"
 	},
 	"devDependencies": {
